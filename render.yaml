@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: admin-service
+    env: docker
+    plan: free
+    dockerCommand: "java -jar Admin-0.0.1-SNAPSHOT.jar"
+    envVars:
+      - key: PORT
+        value: 8019
